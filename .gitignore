@@ -1,0 +1,29 @@
+# Python environment and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Course material (professor's brief and template), not mine to publish
+CSS322 Final project*
+pima-nn/pima-nn-template.ipynb
+**/requirements.txt
+
+# Private notes, plans and prompts: keep every .md local except the README
+*.md
+!README.md
+
+# Course data split: get the public Pima dataset instead (see README)
+**/data/
+
+# Bundles
+*.zip
+
+# Logs that running jobs keep rewriting
+*.log
+
+# Notebook still holds the course template lessons
+reference/project.ipynb
+
+# Claude-made scouting work and the old report draft: keep local
+reference/
+An_Honestly_Validated_*.pdf
