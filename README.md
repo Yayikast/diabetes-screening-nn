@@ -18,4 +18,4 @@ Put `pima-train.csv` and `pima-test-features.csv` in `pima-nn/data/`, then run t
 
 ## Credits
 
-The notebook is built from the CSS322 course template. AI tools (Claude) were used as a tutor and for checking; see the AI-use note in the report.
+The notebook is built from the CSS322 course template. Claude (Anthropic) wrote the code and drafted the report. I am studying it step by step so I can explain every part; see the AI-use note in the report.
