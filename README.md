@@ -20,6 +20,8 @@ A small PyTorch neural network that ranks patients by their risk of diabetes, so
 
 The commit history follows the experiments in order, one change at a time.
 
+The full write-up is in [report.pdf](report.pdf) (IEEE conference format).
+
 ## Data
 
 The Pima Indians Diabetes dataset: 768 women of Pima Indian heritage, aged 21 or older, 8 measurements each, first published in 1988. The course's train/test split is not included in this repository. The public dataset is available from the UCI Machine Learning Repository and Kaggle.
